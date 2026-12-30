@@ -82,8 +82,8 @@
 | **[Citadel](https://www.leetmap-pro.com/company/citadel)** | [Citadel LeetCode Questions (90)](https://www.leetmap-pro.com/company/citadel) | [Citadel SQL](https://www.leetmap-pro.com/sql/citadel) | Monotonic Stack, Heaps, DP |
 | **[DoorDash](https://www.leetmap-pro.com/company/doordash)** | [DoorDash LeetCode Questions (77)](https://www.leetmap-pro.com/company/doordash) | [DoorDash SQL](https://www.leetmap-pro.com/sql/doordash) | BFS/DFS, Trees, Heaps |
 | **[JPMorgan Chase](https://www.leetmap-pro.com/company/jpmorgan)** | [JPMorgan Questions (74)](https://www.leetmap-pro.com/company/jpmorgan) | [JPMorgan SQL](https://www.leetmap-pro.com/sql/jpmorgan) | Arrays, DP, Hash Tables |
-| **[Netflix](https://www.leetmap-pro.com/company/netflix)** | [Netflix LeetCode Questions (63)](https://www.leetmap-pro.com/company/netflix) | [Netflix SQL](https://www.leetmap-pro.com/sql/netflix) | Design, Sliding Window, Graphs |
 | **[Airbnb](https://www.leetmap-pro.com/company/airbnb)** | [Airbnb LeetCode Questions (65)](https://www.leetmap-pro.com/company/airbnb) | [Airbnb SQL](https://www.leetmap-pro.com/sql/airbnb) | Backtracking, BFS/DFS, Trie |
+| **[Netflix](https://www.leetmap-pro.com/company/netflix)** | [Netflix LeetCode Questions (63)](https://www.leetmap-pro.com/company/netflix) | [Netflix SQL](https://www.leetmap-pro.com/sql/netflix) | Design, Sliding Window, Graphs |
 
 ---
 
