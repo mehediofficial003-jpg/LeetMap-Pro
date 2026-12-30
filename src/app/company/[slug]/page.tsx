@@ -7,6 +7,7 @@ import { CompanyDetail, SyncStatus } from '@/types';
 import { Header } from '@/components/Header';
 import { CompanyDetailView } from '@/components/CompanyDetailView';
 import { COMPANY_ALIASES } from '@/utils/aliases';
+import { serializeJsonLd } from '@/utils/json-ld';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
