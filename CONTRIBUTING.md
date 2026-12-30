@@ -46,3 +46,10 @@ Comment on the issue to claim it before starting, so work isn't duplicated. Star
 ## License
 
 By contributing, you agree your contributions are licensed under the MIT License (see `LICENSE`).
+## Code of Conduct
+
+Please read and follow our [Code of Conduct](CODE_OF_CONDUCT.md) in all project spaces.
+
+## Pull requests
+
+When you open a pull request, please fill in the [pull request template](.github/pull_request_template.md) — summary, related issue, type of change, and the checklist (build, tests, lint, and data validation where relevant).
