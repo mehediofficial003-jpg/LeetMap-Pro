@@ -5,6 +5,7 @@ import { notFound, permanentRedirect } from 'next/navigation';
 import { PatternDetail, SyncStatus } from '@/types';
 import { Header } from '@/components/Header';
 import { PatternDetailView } from '@/components/PatternDetailView';
+import { serializeJsonLd } from '@/utils/json-ld';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
