@@ -1,12 +1,13 @@
 {
-  "date": "2026-12-31",
-  "link": "https://leetcode.com/problems/find-center-of-star-graph/",
-  "id": "1791",
-  "title": "Find Center of Star Graph",
-  "slug": "find-center-of-star-graph",
+  "date": "2027-01-01",
+  "link": "https://leetcode.com/problems/first-bad-version/",
+  "id": "278",
+  "title": "First Bad Version",
+  "slug": "first-bad-version",
   "difficulty": "EASY",
   "topics": [
-    "Graph Theory"
+    "Binary Search",
+    "Interactive"
   ],
-  "fetchedAt": 1798691585574
+  "fetchedAt": 1798778943147
 }
