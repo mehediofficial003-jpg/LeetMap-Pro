@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1798778947710,
-  "lastSyncedISO": "2027-01-01T04:49:07Z",
+  "lastSynced": 1798863423930,
+  "lastSyncedISO": "2027-01-02T04:17:03Z",
   "commitSha": "fd80a9a+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#278 First Bad Version",
+      "dailyProblem": "#1796 Second Largest Digit in a String",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3491,
   "sqlProblemsCount": 194,
-  "durationSeconds": 6.72
+  "durationSeconds": 6.62
 }
