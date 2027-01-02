@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import { TimeComplexityGuide } from '@/components/TimeComplexityGuide';
+import { serializeJsonLd } from "@/utils/json-ld";
 
 export const metadata: Metadata = {
   title: 'Time & Space Complexity',
@@ -65,7 +66,7 @@ export default function TimeComplexityPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify([breadcrumbJsonLd, articleJsonLd]) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd([breadcrumbJsonLd, articleJsonLd]) }}
       />
       <TimeComplexityGuide />
     </>

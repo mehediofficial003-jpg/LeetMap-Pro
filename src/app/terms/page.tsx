@@ -13,6 +13,7 @@ import {
   Share2,
   HelpCircle,
 } from 'lucide-react';
+import { serializeJsonLd } from "@/utils/json-ld";
 
 export const metadata = {
   title: 'Terms of Service',
@@ -69,7 +70,7 @@ export default function TermsPage() {
     <div className="min-h-screen flex flex-col bg-[var(--bg-page)] text-[var(--text-main)]">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(termsBreadcrumbJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(termsBreadcrumbJsonLd) }}
       />
       <Header syncStatus={syncStatus} />
 

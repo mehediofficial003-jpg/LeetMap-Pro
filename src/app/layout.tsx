@@ -6,6 +6,7 @@ import { AuthProvider } from "@/context/AuthContext";
 import { Footer } from "@/components/Footer";
 import { BottomAdBanner } from "@/components/BottomAdBanner";
 import { CommandPalette } from "@/components/CommandPalette";
+import { serializeJsonLd } from "@/utils/json-ld";
 import "./globals.css";
 
 export const viewport: Viewport = {
@@ -183,7 +184,7 @@ export default async function RootLayout({
         <Script src="/theme-init.js" strategy="beforeInteractive" />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
         />
       </head>
       <body className="antialiased selection:bg-[var(--text-main)]/15 selection:text-[var(--text-main)]">

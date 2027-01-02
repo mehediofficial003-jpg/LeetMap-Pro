@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { SqlCatalog, SqlCompanySummary, SyncStatus } from '@/types';
 import { SqlHubClient } from '@/components/SqlHubClient';
+import { serializeJsonLd } from "@/utils/json-ld";
 
 export const metadata = {
   title: 'LeetCode SQL 50 & Company-Wise SQL Interview Questions (2026)',
@@ -152,7 +153,7 @@ export default async function SqlPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify([breadcrumbJsonLd, itemListJsonLd, faqJsonLd]) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd([breadcrumbJsonLd, itemListJsonLd, faqJsonLd]) }}
       />
       <SqlHubClient
         companies={companies}

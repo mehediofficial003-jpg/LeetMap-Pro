@@ -4,6 +4,7 @@ import path from 'path';
 import Link from 'next/link';
 import { BookOpen, Database, ExternalLink, GitBranch, RefreshCw, ShieldCheck } from 'lucide-react';
 import { Header } from '@/components/Header';
+import { serializeJsonLd } from "@/utils/json-ld";
 
 export const metadata: Metadata = {
   title: 'About, Data Sources & Methodology',
@@ -100,7 +101,7 @@ export default function AboutPage() {
     <div className="min-h-screen bg-[var(--bg-page)] text-[var(--text-main)]">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify([aboutJsonLd, datasetJsonLd]) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd([aboutJsonLd, datasetJsonLd]) }}
       />
       <Header />
       <main className="max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-10">

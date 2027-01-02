@@ -5,6 +5,7 @@ import { SyncStatus, DailyChallenge, CompanySummary } from '@/types';
 import { HomeClient } from '@/components/HomeClient';
 
 import type { Metadata } from 'next';
+import { serializeJsonLd } from "@/utils/json-ld";
 
 export const metadata: Metadata = {
   applicationName: 'LeetMap Pro',
@@ -107,7 +108,7 @@ export default function HomePage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(homeFaqJsonLd) }}
       />
       <HomeClient
         initialCompanies={initialCompanies}

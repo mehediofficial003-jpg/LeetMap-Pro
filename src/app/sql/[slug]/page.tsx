@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import { CompanyDetail, SyncStatus } from '@/types';
 import { Header } from '@/components/Header';
 import { SqlCompanyDetailView } from '@/components/SqlCompanyDetailView';
+import { serializeJsonLd } from "@/utils/json-ld";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -174,7 +175,7 @@ export default async function SqlCompanyPage({ params }: PageProps) {
     <div className="min-h-screen flex flex-col">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify([breadcrumbJsonLd, faqJsonLd]) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd([breadcrumbJsonLd, faqJsonLd]) }}
       />
       <Header syncStatus={syncStatus} />
       <main className="flex-1 pb-16">

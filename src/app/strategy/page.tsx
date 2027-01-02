@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { PatternSummary, SyncStatus } from '@/types';
 import { StrategyClient } from '@/components/StrategyClient';
+import { serializeJsonLd } from "@/utils/json-ld";
 
 export const metadata = {
   title: 'Coding Interview Strategy & DSA Roadmap',
@@ -130,7 +131,7 @@ export default async function StrategyPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify([breadcrumbJsonLd, articleJsonLd, faqJsonLd]) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd([breadcrumbJsonLd, articleJsonLd, faqJsonLd]) }}
       />
       <StrategyClient patterns={patterns} patternProblems={patternProblems} syncStatus={syncStatus} />
     </>

@@ -14,6 +14,7 @@ import {
   Globe2,
   Database,
 } from 'lucide-react';
+import { serializeJsonLd } from "@/utils/json-ld";
 
 export const metadata = {
   title: 'Privacy Policy',
@@ -70,7 +71,7 @@ export default function PrivacyPage() {
     <div className="min-h-screen flex flex-col bg-[var(--bg-page)] text-[var(--text-main)]">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(privacyBreadcrumbJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(privacyBreadcrumbJsonLd) }}
       />
       <Header syncStatus={syncStatus} />
 

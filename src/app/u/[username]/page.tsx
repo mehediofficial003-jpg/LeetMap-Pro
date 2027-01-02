@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { Header } from '@/components/Header';
 import { PublicProfileView } from '@/components/PublicProfileView';
 import { fetchPublicUserProfile } from '@/utils/server-user';
+import { serializeJsonLd } from "@/utils/json-ld";
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -81,7 +82,7 @@ export default async function PublicProfilePage({ params }: PageProps) {
     <div className="min-h-screen flex flex-col">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(profileJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(profileJsonLd) }}
       />
       <Header />
       <main className="flex-1 pb-16">

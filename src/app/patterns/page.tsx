@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { PatternSummary, SyncStatus } from '@/types';
 import { PatternsHubClient } from '@/components/PatternsHubClient';
+import { serializeJsonLd } from "@/utils/json-ld";
 
 export const metadata = {
   title: 'Browse by Pattern for LeetCode DSA',
@@ -101,7 +102,7 @@ export default async function PatternsPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify([breadcrumbJsonLd, itemListJsonLd]) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd([breadcrumbJsonLd, itemListJsonLd]) }}
       />
       <PatternsHubClient patterns={patterns} patternProblems={patternProblems} syncStatus={syncStatus} />
     </>
